@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-16T14:39:48 IST" name="Default Suite" finished-at="2025-06-16T14:40:16 IST" duration-ms="28447">
+    <groups>
+    </groups>
+    <test started-at="2025-06-16T14:39:48 IST" name="seleniumbasics" finished-at="2025-06-16T14:40:16 IST" duration-ms="28447">
+      <class name="t05_maximisebrowser.C13_ChromeMaximise">
+        <test-method signature="maxBrowser()[pri:0, instance:t05_maximisebrowser.C13_ChromeMaximise@c267ef4]" started-at="2025-06-16T14:39:48 IST" name="maxBrowser" finished-at="2025-06-16T14:40:00 IST" duration-ms="12452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- maxBrowser -->
+        <test-method signature="minBrowser()[pri:0, instance:t05_maximisebrowser.C13_ChromeMaximise@c267ef4]" started-at="2025-06-16T14:40:00 IST" name="minBrowser" finished-at="2025-06-16T14:40:08 IST" duration-ms="7952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- minBrowser -->
+        <test-method signature="resizeBrowser()[pri:0, instance:t05_maximisebrowser.C13_ChromeMaximise@c267ef4]" started-at="2025-06-16T14:40:08 IST" name="resizeBrowser" finished-at="2025-06-16T14:40:16 IST" duration-ms="7974" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resizeBrowser -->
+      </class> <!-- t05_maximisebrowser.C13_ChromeMaximise -->
+    </test> <!-- seleniumbasics -->
+  </suite> <!-- Default Suite -->
+</testng-results>
